@@ -1,0 +1,10 @@
+Projeto: Sistema de Cadastro
+
+Fase 1 - Planejamento:
+- Definição dos requisitos
+
+Fase 2 - Desenvolvimento:
+- Implementação do sistema
+
+Fase 3 - Testes:
+- Testes de funcionamento
